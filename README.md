@@ -14,19 +14,21 @@
 
 ## 🚀 About Me
 
-I'm a 24-year-old software developer passionate about creating innovative solutions and tackling complex challenges. Six years ago, I made the bold decision to move from Argentina to Vienna, Austria, where I've been building my path in the tech world.
+I'm a junior software developer in Vienna, originally from Argentina. I like building tools that people can check: document readers that show their sources, planners that keep to hard rules, and web apps with tests behind them.
 
-I recently **completed the 42 School Common Core** — an intensive programming curriculum that has shaped my problem-solving abilities and technical skills. I also took **2nd place at the Zero One Supercomputing Hackathon**, which earned me an internship. My journey has taught me that the best solutions often come from persistence, creativity, and collaborative thinking.
+I completed the **42 Vienna Common Core** in June 2026 and am now on 42 Advanced. In summer 2026 I was an intern at **UNIQA Insurance Group**, working on production AI products in Python. The internship came from a **2nd place at the Zero One Supercomputing Hackathon**.
 
-> 🌐 My portfolio at [valGSgit.github.io](https://valGSgit.github.io) is available in English, Spanish, German, and Italian!
+**🟢 Open to junior roles in Vienna from February 2027:** Python, AI tools, backend or full-stack.
+
+> 🌐 My portfolio: [valGSgit.github.io](https://valGSgit.github.io)
 
 ### 🏆 Recent Achievements
 
 |     | Achievement | Details |
 | --- | ----------- | ------- |
-| 🎓 | **42 School Common Core — Completed** | Final project: ft_transcendence |
-| 🥈 | **2nd Place — Zero One Supercomputing Hackathon** | Insurance/UNIQA track → secured an internship through the win |
-| 💼 | **Incoming Intern** | Starting my first industry role off the back of the hackathon result |
+| 💼 | **Internship at UNIQA Insurance Group** | July to September 2026, AI products. Nine merge requests merged into three product repositories |
+| 🥈 | **2nd Place, Zero One Supercomputing Hackathon** | Insurance track, May 2026 |
+| 🎓 | **42 Vienna Common Core completed** | June 2026, final project: ft_transcendence |
 
 ### 🌟 What drives me
 
@@ -84,15 +86,33 @@ I recently **completed the 42 School Common Core** — an intensive programming 
 
 ## 💼 Featured Projects
 
+### 🏦 [KYC Form Pre-filler](https://github.com/ValGSgit/Bank-Austria-KYC-Prefiller)
+
+Solo prototype that reads IDs, letters and scans, fills a bank questionnaire and shows the source line for every value. Built with made-up data and AI coding tools.
+
+- 🔎 In a test on 105 public sample ID documents, every wrong reading was flagged for a person to check
+- 🔐 Sign-on, roles, virus scanning, encrypted storage and an audit log
+
+`Python` `FastAPI` `OCR` `Vue 3` `Docker`
+
+### 🌱 [GreenOps Orchestrator](https://github.com/ValGSgit/TEB-AI-Hackathon-Critical-Infrastructure-and-Energy-Security) — TEB AI Hackathon
+
+Plans where, when and on which hardware 15 cloud jobs run across 11 European data centres. Built in a team of two. [Live site](https://valgsgit.github.io/TEB-AI-Hackathon-Critical-Infrastructure-and-Energy-Security/)
+
+- 📉 46% less carbon than a simple scheduler in our offline benchmark, with every job on time
+- 🧪 102 automated tests
+
+`Python` `Docker` `GitHub Actions`
+
 ### 🦙 [Transcendence (AlpacaParty)](https://github.com/ValGSgit/AlpacaParty-ft_transcendence) — 42 Final Project
 
-**Full-Stack Social Gaming Platform** combining an interactive 3D Alpaca Farm game with social networking features.
+**Full-Stack Social Gaming Platform** combining an interactive 3D Alpaca Farm game with social networking features. Team of four; I was product owner and wrote most of the backend.
 
 - 🎮 3D game environment built with Three.js
 - 🔐 Secure authentication (JWT + OAuth 2.0 + 2FA)
 - 💬 Real-time chat with Socket.io
 - 🐳 Fully containerized with Docker, Nginx reverse proxy with SSL
-- 🗄️ Dual-database architecture (SQLite/PostgreSQL), tested with Jest/Supertest
+- 🗄️ PostgreSQL database with 27 Prisma models
 
 `Vue 3` `Vite` `Three.js` `Pinia` `Socket.io` `Node.js` `Express.js` `PostgreSQL 16` `Docker` `Nginx`
 
@@ -100,23 +120,25 @@ I recently **completed the 42 School Common Core** — an intensive programming 
 
 AI **Conversion Coach** that detects when a visitor is about to abandon an online insurance calculator and fires per-segment interventions — a trained gradient-boosting classifier blended with transparent hard rules, fully auditable.
 
-- 📈 On held-out journeys: online conversion **~4.8% → ~17.3% (×3.6)**, trigger precision 72% / recall 86%
+- 📈 In simulation, on held-out journeys: online conversion **~4.8% → ~17.3% (×3.6)**, trigger precision 72% / recall 86%
 - 🧠 Not an LLM wrapper — real ML detection + grounded, per-segment decision logic
 
 `Python` `scikit-learn` `Gradient Boosting` `FastAPI`
 
-### 🌍 [Veltara](https://github.com/ValGSgit/Veltara) — Online World Game
+### 📱 [ReorgLife](https://github.com/ValGSgit/reorg-life) — in development
 
-Full-stack social platform centered around a shared Three.js planet with real-time region multiplayer, AI-powered world features, and a developer API + SDK ecosystem.
+Private life tracker for the phone. All data stays on the device in an encrypted database, with no backend and no analytics. 348 automated tests.
 
-`Three.js` `TailwindCSS` `Cloudflare Workers` `Durable Objects` `Supabase + pgvector` `Stripe` `pnpm monorepo`
+`TypeScript` `React Native` `Expo` `SQLite`
 
 ### ⚙️ More Projects
 
 | Project | Description | Built With |
 | ------- | ----------- | ---------- |
-| 🌐 [WebServ](https://github.com/ValGSgit/webserv) | High-performance HTTP/1.1 server from scratch — non-blocking I/O (epoll), multiple server instances, CGI (Python, PHP, Perl, Ruby, Shell), file uploads, NGINX-inspired config syntax | `C++98` |
+| 📡 [ft_ping](https://github.com/ValGSgit/42AC/tree/main/ft_ping) | My own `ping`, with raw sockets and hand-built ICMP packets | `C` |
+| 🌐 [WebServ](https://github.com/ValGSgit/webserv) | HTTP/1.1 server from scratch — non-blocking I/O (epoll), multiple server instances, CGI (Python, PHP, Perl, Ruby, Shell), file uploads, NGINX-inspired config syntax | `C++98` |
 | 🐚 [Minishell](https://github.com/ValGSgit/Minishell) | Minimalist UNIX shell with pipes, redirections, environment variable expansion, signal handling, history, and built-ins | `C` |
+| 🌍 [Veltara](https://github.com/ValGSgit/Veltara) | Early-stage social platform around a shared 3D planet | `Three.js` `Cloudflare Workers` |
 | 📁 [PISSM](https://github.com/ValGSgit/PISSM) | Terminal file manager with a color-coded UI, vim-like keybindings, recursive search, and smart clipboard management | `Fortran` |
 | 📦 [42CC](https://github.com/ValGSgit/42CC) | The complete 42 Common Core: libft, ft_printf, get_next_line, push_swap, pipex, FdF, cub3D, philosophers, minishell, C++ modules, webserv, inception, ft_transcendence | `C` `C++` `Docker` |
 
@@ -133,8 +155,9 @@ Full-stack social platform centered around a shared Three.js planet with real-ti
 
 ## 🎯 Current Focus
 
-- 💼 **Starting my internship** — earned through 2nd place at the Zero One Supercomputing Hackathon
-- 🤖 **AI/ML Engineering** — building on the applied ML work from the hackathon
+- 💼 **Looking for a junior developer role** in Vienna from February 2027
+- 🤖 **AI tools people can check** — document reading, evaluation and testing
+- 🔌 **42 Advanced** — network and kernel projects in C and assembly
 - 🌱 **Deepening Cloud & DevOps Knowledge**
 
 ## 🌍 My Journey
